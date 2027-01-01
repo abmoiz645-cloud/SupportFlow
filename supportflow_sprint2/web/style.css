@@ -15,4 +15,4 @@ button[aria-busy="true"]{cursor:wait;opacity:.7}
 .controls{flex-wrap:wrap}
 
 /* Feature rollout: assignment and conversation controls arrive in later PRs. */
-.assignment-card,.conversation-card{display:none!important}
+.assignment-card{display:none!important}
