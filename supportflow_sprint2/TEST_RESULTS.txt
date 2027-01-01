@@ -1,0 +1,53 @@
+Initial database counts: {'users': 15, 'categories': 10, 'tickets': 20, 'messages': 38, 'assignments': 16, 'sessions': 0}
+PASS: Five related main tables each contain 10+ realistic seeded records
+PASS: Relational data passes foreign-key integrity check
+PASS: Passwords stored as salted hashes
+PASS: All private endpoints reject unauthenticated requests
+PASS: Three roles authenticate and sessions identify role
+PASS: Registration cannot self-promote; invalid/duplicate fields rejected
+PASS: View/edit personal profile persists; role tampering and duplicate email blocked
+PASS: Role-restricted staff and assignment endpoints
+PASS: Ticket lists are scoped to admin, owner and assigned agent
+PASS: Direct object ID attacks rejected for list/detail/replies/update/delete
+PASS: Search plus status and priority filters operate together
+PASS: Category filter
+PASS: Assignment filter
+PASS: Dashboard counts match actual data
+PASS: Create ticket persists and updates role-scoped dashboards
+PASS: Read created ticket
+PASS: Ticket edit persists; protected fields cannot be changed
+PASS: Create/read assignment; assigned agent gains access; duplicate blocked
+PASS: Reassignment revokes old agent access and grants new access
+PASS: Assigned agent updates ticket status; cannot delete customer ticket
+PASS: Reply creation, conversation reads and internal note privacy
+PASS: Reply edit persists; cross-author and hidden-note updates denied
+PASS: Reply delete by author persists; other author denied
+PASS: Assignment delete leaves ticket intact and revokes agent access
+PASS: Session and data persist across server restart
+PASS: Ticket deletion cascades to replies and assignment; no orphan records
+PASS: Foreign key integrity after CRUD
+PASS: Dashboard returns to initial total after deletion
+PASS: Logout revokes session at backend
+PASS: Admin can add staff; customer cannot
+PASS: Existing OS race demonstration remains functional
+PASS: Four concurrent HTTP creates commit correctly
+ALL 32 API/DB CHECKS PASSED
+PASS: Logged-out frontend renders only the sign-in screen
+PASS: Customer dashboard is generated from real database stats
+PASS: Customer navigation restricts admin routes and saves refresh session
+PASS: Frontend API client saves profile to real backend
+PASS: New-ticket form has real category/priority inputs
+PASS: Dashboard refresh includes newly created ticket
+PASS: Ticket detail renderer and customer CRUD controls
+PASS: Reply and ticket changes display from database
+PASS: Reply update renders
+PASS: Destructive action renders a confirmation dialog
+PASS: Frontend logout clears refresh token
+PASS: Administrator assignment screen renders real records
+PASS: Assignment creation reflects in list
+PASS: Reassignment reflects in list
+PASS: Removed assignment no longer appears
+PASS: Deleting ticket restores real dashboard total
+ALL 16 FRONTEND CONTRACT CHECKS PASSED
+
+Full Chromium UI suite: not executed successfully; installed launcher points to a missing browser binary. Optional suite provided in tests/browser_test.py.
