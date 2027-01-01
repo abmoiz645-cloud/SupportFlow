@@ -1,0 +1,28 @@
+{
+ "categories": {
+  "Billing": ["charged twice for my payment duplicate charge refund","invoice incorrect tax price bill charged extra","subscription renewal card declined payment failed","refund money back credit balance wrong fee","unauthorized transaction on my bank statement","billing receipt receipt invoice payment issue","discount coupon not applied at checkout","cancel subscription stop automatic renewal"],
+  "Technical": ["application crashes when opening app error screen","server slow website unavailable internal server error","button not working bug broken page error","cannot upload file attachment error","website freezes timeout connection failed","software update causing app crash","api request fails network connection error","mobile app blank screen loading issue"],
+  "Account": ["forgot password cannot log in reset password","account locked unable to sign in","change email address profile username","two factor verification code not received otp","account hacked suspicious login secure account","cannot register new account duplicate email","delete my account personal profile settings","permission denied user access authentication"],
+  "Delivery": ["order package not delivered late shipment tracking","parcel arrived damaged missing product","wrong item delivered package replacement","track shipping status courier delivery","delivery address incorrect change shipping","order arrived missing items boxes","expected package yesterday still waiting","return item arrange pickup courier"],
+  "General": ["how do i use this service question help","where can i find information working hours","what are your contact details","request a new feature suggestion improvement","thank you for your assistance feedback","can you explain your policy","need more information about product","general enquiry about service options"]
+ },
+ "sentiments": {
+  "Negative": ["angry frustrated disappointed terrible service unacceptable","hate this broken app worst experience","still not fixed wasted time very upset","unhappy ridiculous horrible issue annoyed","please fix immediately this is unacceptable","very frustrating not working terrible"],
+  "Neutral": ["please help me with an issue","how can i track my order","i would like to update my details","question about payment and account","can you tell me the status","request information on my invoice"],
+  "Positive": ["thank you very helpful excellent great service","love the app really happy satisfied","amazing support appreciate your quick response","wonderful experience everything works perfectly","thanks fantastic help good job","very pleased grateful outstanding service"]
+ },
+ "priorities": {
+  "Urgent": ["urgent emergency production outage all users down critical","account hacked unauthorized fraud stolen card security breach","business completely stopped server down immediately","cannot access account urgent deadline today","payment charged repeatedly financial loss urgent","data lost critical service unavailable"],
+  "High": ["cannot login locked out need access today","payment failed order missing still not resolved","app crashes every time unable to work","package damaged replacement required soon","wrong charge refund overdue repeated issue","unable to complete checkout error important"],
+  "Medium": ["please help me fix error with my account","order delayed tracking information missing","invoice needs correction billing question","feature not working issue on mobile app","change profile email need assistance","request update on my support issue"],
+  "Low": ["general question feedback feature suggestion","how do i find information about plans","minor visual typo cosmetic issue","when is your office open","thank you suggestion for future update","request information no rush"]
+ },
+ "teams":{"Billing":"Finance","Technical":"Engineering","Account":"Account support","Delivery":"Logistics","General":"Customer care"},
+ "knowledge":{
+ "Billing":"Please share the invoice or order reference and the transaction date (never your full card number). We will verify the transaction and review any eligible refund or correction.",
+ "Technical":"Please share the device, browser, error message and steps that reproduce the issue. Try refreshing or restarting the app. Our technical team will investigate.",
+ "Account":"Please use the password reset option or confirm the email associated with your account. Do not share your password or verification codes. Our account team can review access.",
+ "Delivery":"Please provide your order reference and tracking number. We will check the shipment and arrange the appropriate next step for missing or damaged items.",
+ "General":"Please share any additional details so we can understand your request and provide the most appropriate guidance."
+ }
+}
