@@ -13,6 +13,3 @@ button.danger-outline{color:#ac3333;border-color:#eacaca;background:#fff}button.
 button[aria-busy="true"]{cursor:wait;opacity:.7}
 .drawer-card form{margin-top:12px}
 .controls{flex-wrap:wrap}
-
-/* Feature rollout: assignment and conversation controls arrive in later PRs. */
-.assignment-card{display:none!important}

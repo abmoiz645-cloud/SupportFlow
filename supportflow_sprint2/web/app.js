@@ -56,7 +56,7 @@ async function signIn(path,data){
   const r=await api(path,'POST',data);S.token=r.token;S.user=r.user;sessionStorage.setItem('sf_sprint2_token',r.token);
   try{await load();S.page='overview';render();toast('Signed in successfully')}catch(e){clearSession();throw e}
 }
-const navs=()=>[['overview','grid','Overview'],['tickets','ticket',userRole()==='customer'?'My tickets':userRole()==='agent'?'Assigned tickets':'All tickets'],...(false?[['assignments','person',userRole()==='admin'?'Assignments':'My assignments']]:[]),...(userRole()==='admin'?[['team','team','Team management'],['os','cpu','OS monitor']]:[]),['profile','person','My profile']];
+const navs=()=>[['overview','grid','Overview'],['tickets','ticket',userRole()==='customer'?'My tickets':userRole()==='agent'?'Assigned tickets':'All tickets'],...(userRole()!=='customer'?[['assignments','person',userRole()==='admin'?'Assignments':'My assignments']]:[]),...(userRole()==='admin'?[['team','team','Team management'],['os','cpu','OS monitor']]:[]),['profile','person','My profile']];
 function render(){
   if(!S.user){renderLogin();return}
   if(!navs().some(n=>n[0]===S.page))S.page='overview';
